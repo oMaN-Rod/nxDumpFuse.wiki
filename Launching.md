@@ -7,7 +7,7 @@ The release for Ubuntu includes `nxDumpFuse.sh` and `Run Executable.desktop` fil
 - Make sure nxDumpFuse is set to `Allowing executing file as program` via properties or with `sudo chmod +x %PATH%/nxDumpFuse`
 
 <p align="center">
-    [[/assets/AllowExecute.png|Allow]]
+    [[assets/AllowExecute.png|Allow]]
     <img src="assets/AllowExecute.png">
 </p>
 
